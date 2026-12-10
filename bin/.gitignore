@@ -1,0 +1,19 @@
+# Java / Maven / Eclipse
+backend/target/
+.classpath
+.project
+.settings/
+*.log
+
+# Node / React / Vite
+frontend/node_modules/
+frontend/dist/
+.env.local
+
+# OS & Office Temp
+.DS_Store
+Thumbs.db
+~$*.xlsx
+~$*.docx
+~$*.pptx
+/target/

@@ -16,3 +16,4 @@ Thumbs.db
 ~$*.xlsx
 ~$*.docx
 ~$*.pptx
+/target/
